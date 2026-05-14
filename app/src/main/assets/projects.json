@@ -1,0 +1,96 @@
+{
+  "projects": [
+    {
+      "id": "road-001",
+      "titleEn": "Main Road Repair",
+      "titleKn": "ಮುಖ್ಯ ರಸ್ತೆ ದುರಸ್ತಿ",
+      "budget": 1250000,
+      "completionDate": "2026-08-20",
+      "statusEn": "Work in progress",
+      "statusKn": "ಕೆಲಸ ಪ್ರಗತಿಯಲ್ಲಿದೆ",
+      "progress": 58,
+      "contractor": "Sri Lakshmi Infra Works",
+      "locationEn": "Basavanahalli main road",
+      "locationKn": "ಬಸವನಹಳ್ಳಿ ಮುಖ್ಯ ರಸ್ತೆ",
+      "updatesEn": [
+        "Drainage work completed near the school junction.",
+        "Road base layer finished for 600 meters.",
+        "Asphalt laying scheduled after quality inspection."
+      ],
+      "updatesKn": [
+        "ಶಾಲೆ ಜಂಕ್ಷನ್ ಹತ್ತಿರ ಚರಂಡಿ ಕೆಲಸ ಪೂರ್ಣಗೊಂಡಿದೆ.",
+        "600 ಮೀಟರ್ ರಸ್ತೆಯ ಆಧಾರ ಪದರ ಪೂರ್ಣಗೊಂಡಿದೆ.",
+        "ಗುಣಮಟ್ಟ ಪರಿಶೀಲನೆಯ ನಂತರ ಅಸ್ಫಾಲ್ಟ್ ಕೆಲಸ ನಿಗದಿಯಾಗಿದೆ."
+      ]
+    },
+    {
+      "id": "water-002",
+      "titleEn": "Borewell Installation",
+      "titleKn": "ಬೋರ್‌ವೆಲ್ ಅಳವಡಿಕೆ",
+      "budget": 640000,
+      "completionDate": "2026-07-15",
+      "statusEn": "Awaiting motor fitting",
+      "statusKn": "ಮೋಟರ್ ಅಳವಡಿಕೆ ಬಾಕಿ",
+      "progress": 72,
+      "contractor": "Nandi Water Services",
+      "locationEn": "Ward 3, temple street",
+      "locationKn": "ವಾರ್ಡ್ 3, ದೇವಾಲಯ ಬೀದಿ",
+      "updatesEn": [
+        "Drilling completed to 420 feet.",
+        "Water yield test passed.",
+        "Motor and pipeline fitting pending."
+      ],
+      "updatesKn": [
+        "420 ಅಡಿ ತನಕ ತೋಡುವ ಕೆಲಸ ಪೂರ್ಣಗೊಂಡಿದೆ.",
+        "ನೀರಿನ ಉತ್ಪಾದನೆ ಪರೀಕ್ಷೆ ಯಶಸ್ವಿಯಾಗಿದೆ.",
+        "ಮೋಟರ್ ಮತ್ತು ಪೈಪ್‌ಲೈನ್ ಅಳವಡಿಕೆ ಬಾಕಿ ಇದೆ."
+      ]
+    },
+    {
+      "id": "pond-003",
+      "titleEn": "Pond Rejuvenation",
+      "titleKn": "ಕೆರೆ ಪುನರುಜ್ಜೀವನ",
+      "budget": 2100000,
+      "completionDate": "2026-10-05",
+      "statusEn": "Desilting started",
+      "statusKn": "ಹೂಳು ತೆಗೆಯುವ ಕೆಲಸ ಆರಂಭವಾಗಿದೆ",
+      "progress": 34,
+      "contractor": "Green Gram Panchayat Mission",
+      "locationEn": "Old tank bund",
+      "locationKn": "ಹಳೆಯ ಕೆರೆ ಏರಿ",
+      "updatesEn": [
+        "Boundary marking completed.",
+        "Desilting machinery moved to site.",
+        "Community planting drive planned after bund repair."
+      ],
+      "updatesKn": [
+        "ಗಡಿ ಗುರುತು ಮಾಡುವ ಕೆಲಸ ಪೂರ್ಣಗೊಂಡಿದೆ.",
+        "ಹೂಳು ತೆಗೆಯುವ ಯಂತ್ರಗಳನ್ನು ಸ್ಥಳಕ್ಕೆ ತರಲಾಗಿದೆ.",
+        "ಏರಿ ದುರಸ್ತಿ ನಂತರ ಸಮುದಾಯ ಗಿಡ ನೆಡುವ ಕಾರ್ಯಕ್ರಮ ಯೋಜಿಸಲಾಗಿದೆ."
+      ]
+    },
+    {
+      "id": "hall-004",
+      "titleEn": "Community Hall Renovation",
+      "titleKn": "ಸಮುದಾಯ ಭವನ ನವೀಕರಣ",
+      "budget": 1780000,
+      "completionDate": "2026-09-12",
+      "statusEn": "Roof and wiring work active",
+      "statusKn": "ಮಾಳಿಗೆ ಮತ್ತು ವಿದ್ಯುತ್ ಕೆಲಸ ನಡೆಯುತ್ತಿದೆ",
+      "progress": 49,
+      "contractor": "Kaveri Civil Associates",
+      "locationEn": "Panchayat office campus",
+      "locationKn": "ಪಂಚಾಯತ್ ಕಚೇರಿ ಆವರಣ",
+      "updatesEn": [
+        "Old roofing material removed.",
+        "Electrical conduits installed.",
+        "Wall plastering inspection due this week."
+      ],
+      "updatesKn": [
+        "ಹಳೆಯ ಮೇಲ್ಛಾವಣಿ ಸಾಮಗ್ರಿ ತೆರವುಗೊಳಿಸಲಾಗಿದೆ.",
+        "ವಿದ್ಯುತ್ ಕಂಡ್ಯೂಟ್‌ಗಳನ್ನು ಅಳವಡಿಸಲಾಗಿದೆ.",
+        "ಈ ವಾರ ಗೋಡೆ ಪ್ಲಾಸ್ಟರಿಂಗ್ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ."
+      ]
+    }
+  ]
+}

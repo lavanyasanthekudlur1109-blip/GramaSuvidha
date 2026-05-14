@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "827670566257",
+    "project_id": "grama-suvidha-40e58",
+    "storage_bucket": "grama-suvidha-40e58.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:827670566257:android:6ebf1dacafdd982b01d2d0",
+        "android_client_info": {
+          "package_name": "com.mindmatrix.gramasuvidha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZCNZ3IBx9fyma1EfbMw88WVMlEbESYlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
